@@ -1,6 +1,6 @@
 # This is the thoughts on balancing on giving a abbrev of a word and make it unique and meaningful at a glance.
 
-1. if the word is shorter than 5 (not include 5), then leave it as is. eg: quit  
+1. if the word is shorter than 4 (include 4), then leave it as is. eg: quit  
 2. Else if: same letter appeared together, then drop one. eg: enroll->enrol  
 3. remove non-pronouncing letters, especially at the end of a word, then drop it. eg: route -> rout  
 &nbsp;&nbsp;&nbsp;&nbsp;3. 1. Lots of ending ‘e’s that don’t make a sound can be removed.   
